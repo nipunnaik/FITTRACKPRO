@@ -15,10 +15,10 @@ from reportlab.lib.enums import TA_CENTER
 from ml import calculate_tdee, get_diet_plan, get_all_workouts
 
 app = Flask(__name__)
-app.secret_key = "super_secret_business_key"
+app.secret_key = " "
 
 # --- AI CHATBOT SETUP ---
-genai.configure(api_key='AIzaSyATyMSPffWIzAbLz0-ZLFVHpNdxISVXaBc')
+genai.configure(api_key='Enter your api key gemini api')
 system_instruction = "You are a professional elite fitness coach. Be concise, expert, and strictly answer questions related to fitness, diet, and the user's profile. Be highly encouraging but strict."
 ai_model = genai.GenerativeModel('gemini-2.5-flash', system_instruction=system_instruction)
 
